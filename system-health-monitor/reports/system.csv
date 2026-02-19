@@ -1,0 +1,4 @@
+Metric,Current Value,Current Risk,Predicted Average,Predicted Risk
+CPU,27.4,LOW,22.520000000000003,LOW
+RAM,83.9,CRITICAL,83.67999999999999,CRITICAL
+Disk,29.6,LOW,29.6,LOW
